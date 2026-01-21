@@ -34,7 +34,7 @@ export default function SalesTable() {
               <th className="px-6 py-4 text-left">Produit</th>
               <th className="px-6 py-4 text-left">Catégorie</th>
               <th className="px-6 py-4 text-left">Quantité</th>
-              <th className="px-6 py-4 text-left">Prix</th>
+              <th className="px-6 py-4 text-left">Prix unitaire</th>
               <th className="px-6 py-4 text-left">Date</th>
               <th className="px-6 py-4 text-right">Total</th>
             </tr>

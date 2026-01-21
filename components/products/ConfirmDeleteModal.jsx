@@ -30,7 +30,7 @@ export default function ConfirmDeleteModal({
           </button>
           <button
             onClick={onConfirm}
-            className="px-4 py-2 rounded-lg bg-[#FF9A8B] text-white"
+            className="px-4 py-2 rounded-lg bg-[#fc3e21] text-white"
           >
             Supprimer
           </button>

@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Sidebar from "@/components/layout/Sidebar";
 import Header from "@/components/layout/Header";
 import { ArrowLeft, Plus } from "lucide-react";
+import toast from 'react-hot-toast';
 
 export default function AddProductPage() {
   const router = useRouter();
@@ -52,6 +53,7 @@ export default function AddProductPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(newProduct),
       });
+       toast.success("Produit ajouté avec succès ✅");
       router.push("/products"); // Retour à la liste après ajout
     } catch (error) {
       console.error("Erreur ajout produit:", error);

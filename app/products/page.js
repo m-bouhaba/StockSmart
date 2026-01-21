@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Sidebar from "@/components/layout/Sidebar";
 import Header from "@/components/layout/Header";
 import { Search, Edit, Trash2, Eye } from "lucide-react";
-
+import toast from 'react-hot-toast';
 import EditProductModal from "@/components/products/EditProductModal";
 import ConfirmDeleteModal from "@/components/products/ConfirmDeleteModal";
 
@@ -83,6 +83,8 @@ export default function ProductsPage() {
       });
       setDeleteProduct(null);
       fetchProducts();
+
+      toast.success("Produit supprimé avec succès");
     } catch (error) {
       console.error("Erreur suppression:", error);
     }
@@ -91,8 +93,8 @@ export default function ProductsPage() {
   /* ================= UTILS ================= */
   const formatCurrency = (value) =>
     new Intl.NumberFormat("fr-FR", {
-      style: "currency",
-      currency: "MAD",
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
     }).format(value);
 
   /* ================= RENDER ================= */
@@ -168,7 +170,7 @@ export default function ProductsPage() {
                   <th className="px-6 py-3 text-left">Nom</th>
                   <th className="px-6 py-3 text-left">Catégorie</th>
                   <th className="px-6 py-3 text-left">Quantité</th>
-                  <th className="px-6 py-3 text-left">Prix</th>
+                  <th className="px-6 py-3 text-left">Prix (MAD)</th>
                   <th className="px-6 py-3 text-right">Actions</th>
                 </tr>
               </thead>
@@ -189,18 +191,18 @@ export default function ProductsPage() {
                       <td className="px-6 py-4">{formatCurrency(product.price)}</td>
                       <td className="px-6 py-4 text-right">
                         <div className="flex justify-end gap-2">
-                          <a href={`/products/${product.id}`} className="p-2 bg-[#4FD1C5]/10 text-[#4FD1C5] rounded-lg">
+                          <a href={`/products/${product.id}`} className="p-2 bg-[#4FD1C5]/10 text-[#43b0a5] rounded-lg">
                             <Eye size={16} />
                           </a>
                           <button
                             onClick={() => setEditProduct(product)}
-                            className="p-2 bg-[#8B7FD9]/10 text-[#8B7FD9] rounded-lg"
+                            className="p-2 bg-[#8B7FD9]/10 text-[#7e72c8] rounded-lg"
                           >
                             <Edit size={16} />
                           </button>
                           <button
                             onClick={() => setDeleteProduct(product)}
-                            className="p-2 bg-[#FF9A8B]/10 text-[#FF9A8B] rounded-lg"
+                            className="p-2 bg-[#FF9A8B]/10 text-[#fc3e21] rounded-lg"
                           >
                             <Trash2 size={16} />
                           </button>

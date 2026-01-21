@@ -1,35 +1,35 @@
 {
   "products": [
     {
-      "id": 1,
-      "name": "Clavier",
+      "id": "1",
+      "name": "Clavier MECA",
       "category": "Électronique",
       "price": 25,
-      "description":"dfghjkjhgfghjhgf",
+      "description": "dfghjkjhgfghjhgf",
       "quantity": 100
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Stylos gel (paquet de 12)",
       "category": "Fournitures de bureau",
       "price": 800,
-      "description":"dfghjkjhgfghjhgf",
+      "description": "dfghjkjhgfghjhgf",
       "quantity": 500
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "T-shirt",
       "category": "Vêtements",
       "price": 15,
-      "description":"dfghjkjhgfghjhgf",
+      "description": "dfghjkjhgfghjhgf",
       "quantity": 1000
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Cahier A4 ligné",
       "category": "Fournitures de bureau",
       "price": 800,
-      "description":"dfghjkjhgfghjhgf",
+      "description": "description",
       "quantity": 1000
     },
     {
@@ -38,12 +38,12 @@
       "quantity": 100,
       "price": 50,
       "category": "Électronique",
-      "description": "Souris ergonomique sans fil avec batterie longue durée"
+      "description": "Souris ergonomique sans fil avec batterie longue durée souris"
     }
   ],
   "sales": [
     {
-      "id": 1,
+      "id": "1",
       "product_name": "Clavier",
       "category_name": "Électronique",
       "quantity_sold": 5,
@@ -51,7 +51,7 @@
       "sale_date": "2026-01-18"
     },
     {
-      "id": 2,
+      "id": "2",
       "product_name": "Stylos gel (paquet de 12)",
       "category_name": "Fournitures de bureau",
       "quantity_sold": 105,
@@ -59,7 +59,7 @@
       "sale_date": "2026-01-18"
     },
     {
-      "id": 3,
+      "id": "3",
       "product_name": "T-shirt",
       "category_name": "Vêtements",
       "quantity_sold": 100,
@@ -67,7 +67,7 @@
       "sale_date": "2026-01-17"
     },
     {
-      "id": 4,
+      "id": "4",
       "product_name": "Cahier A4 ligné",
       "category_name": "Fournitures de bureau",
       "quantity_sold": 10,

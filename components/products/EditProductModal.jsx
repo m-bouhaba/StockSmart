@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { X } from "lucide-react";
-
+import toast from 'react-hot-toast';
 const API_URL = "http://localhost:4000";
 
 export default function EditProductModal({
@@ -52,6 +52,8 @@ export default function EditProductModal({
         quantity: Number(formData.quantity),
       }),
     });
+    toast.success("Produit modifié avec succès");
+
 
     onSuccess?.();
     onClose();
